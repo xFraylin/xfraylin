@@ -46,12 +46,15 @@ fraylin@xfraylin:~$ cat ./focus.txt
 - 🥈 **Silver** — WorldSkills Chile 2023
 - 🌍 **Competitor** — WorldSkills Lyon 2024 (20+ countries)
 
-**Certifications & paths**
+**Industry certifications**
 <p>
-  <img src="https://img.shields.io/badge/CNSP-Certified_Network_Security_Practitioner-22d3ee?style=flat-square&labelColor=0b0f14">
+  <img src="https://img.shields.io/badge/eCPPT-INE_·_Professional_Pentester-22d3ee?style=flat-square&labelColor=0b0f14">
+  <img src="https://img.shields.io/badge/eCDFP-INE_·_Digital_Forensics_Pro-22d3ee?style=flat-square&labelColor=0b0f14">
+  <img src="https://img.shields.io/badge/eJPT-INE_·_Junior_Pentester-22d3ee?style=flat-square&labelColor=0b0f14">
+  <img src="https://img.shields.io/badge/CNSP-Network_Security_Practitioner-0ea5e9?style=flat-square&labelColor=0b0f14">
+  <img src="https://img.shields.io/badge/Cyber_Security_Analyst-CyberWarFare_Labs-0ea5e9?style=flat-square&labelColor=0b0f14">
   <img src="https://img.shields.io/badge/Cisco-CyberOps_Associate-0ea5e9?style=flat-square&labelColor=0b0f14&logo=cisco&logoColor=white">
   <img src="https://img.shields.io/badge/Cisco-CCNA_Intro_to_Networks-0ea5e9?style=flat-square&labelColor=0b0f14&logo=cisco&logoColor=white">
-  <img src="https://img.shields.io/badge/TryHackMe-Jr_Penetration_Tester-c9d1d9?style=flat-square&labelColor=0b0f14&logo=tryhackme&logoColor=white">
   <img src="https://img.shields.io/badge/ISC2-Candidate-c9d1d9?style=flat-square&labelColor=0b0f14">
 </p>
 
